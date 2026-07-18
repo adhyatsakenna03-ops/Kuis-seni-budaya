@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang='id'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Kuis Seni Budaya</title></head><body><h1>🎨 Kuis Seni Budaya</h1><h2>Materi: Apa Itu Gambar Model</h2><form id='q'>
+<p>1. Apa yang dimaksud gambar model?</p>
+<label><input type='radio' name='q1' value='0'> Gambar khayalan</label><br>
+<label><input type='radio' name='q1' value='1'> Gambar yang meniru objek nyata</label><br>
+<label><input type='radio' name='q1' value='0'> Gambar kartun</label><br>
+<button type='button' onclick='nilai()'>Selesai</button></form>
+<p id='hasil'></p>
+<script>
+function nilai(){let s=0;let a=document.querySelector('input[name=q1]:checked');if(a)s+=parseInt(a.value);document.getElementById('hasil').textContent='Skor: '+(s*100)+'/100';}
+</script></body></html>
